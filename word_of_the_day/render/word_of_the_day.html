@@ -1,0 +1,24 @@
+{% extends "plugin.html" %}
+
+{% block content %}
+<div class="wotd">
+    <div class="wotd-header">
+        <span class="wotd-label">Word of the Day</span>
+        <span class="wotd-date">{{ date_label }}</span>
+    </div>
+
+    <div class="wotd-main">
+        <h1 class="wotd-word" style="font-size: {{ word_vw }}vw;">{{ word }}</h1>
+        <div class="wotd-meta">
+            {% if pronunciation %}<span class="wotd-pronunciation">{{ pronunciation }}</span>{% endif %}
+            {% if part_of_speech %}<span class="wotd-pos">{{ part_of_speech }}</span>{% endif %}
+        </div>
+        <p class="wotd-definition wotd-definition-{{ definition_size }}">{{ definition }}</p>
+        {% if example %}
+        <p class="wotd-example">&ldquo;{{ example }}&rdquo;</p>
+        {% endif %}
+    </div>
+
+    <div class="wotd-footer">Merriam-Webster</div>
+</div>
+{% endblock %}

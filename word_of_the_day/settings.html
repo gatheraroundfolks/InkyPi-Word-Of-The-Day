@@ -1,0 +1,33 @@
+<div class="form-group">
+    <label for="definition_style" class="form-label">Definition</label>
+    <select id="definition_style" name="definition_style" class="form-input">
+        <option value="short">Short (one line)</option>
+        <option value="full">Full (a sentence or two)</option>
+    </select>
+</div>
+
+<div class="form-group">
+    <label for="show_pronunciation" class="form-label">Show pronunciation</label>
+    <select id="show_pronunciation" name="show_pronunciation" class="form-input">
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+    </select>
+</div>
+
+<div class="form-group">
+    <label for="show_example" class="form-label">Show example sentence</label>
+    <select id="show_example" name="show_example" class="form-input">
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+    </select>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    if (loadPluginSettings) {
+        document.getElementById('definition_style').value = pluginSettings.definition_style || 'short';
+        document.getElementById('show_pronunciation').value = pluginSettings.show_pronunciation || 'yes';
+        document.getElementById('show_example').value = pluginSettings.show_example || 'yes';
+    }
+});
+</script>

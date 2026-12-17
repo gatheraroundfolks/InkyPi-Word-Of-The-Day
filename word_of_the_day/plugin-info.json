@@ -1,0 +1,6 @@
+{
+    "display_name": "Word of the Day",
+    "id": "word_of_the_day",
+    "class": "WordOfTheDay",
+    "repository": "https://github.com/gatheraroundfolks/InkyPi-Word-Of-The-Day"
+}

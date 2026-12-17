@@ -1,0 +1,83 @@
+.wotd {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-sizing: border-box;
+    padding: 4vh 5vw;
+}
+
+.wotd-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 0.5vh solid currentColor;
+    padding-bottom: 1.5vh;
+    font-size: 3.2vw;
+}
+
+.wotd-label {
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.wotd-date {
+    opacity: 0.8;
+}
+
+.wotd-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.wotd-word {
+    margin: 0;
+    line-height: 1.05;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.wotd-meta {
+    margin-top: 1.5vh;
+    font-size: 3.4vw;
+    display: flex;
+    gap: 2vw;
+    align-items: baseline;
+}
+
+.wotd-pos {
+    font-style: italic;
+    opacity: 0.8;
+}
+
+.wotd-definition {
+    margin: 2.5vh 0 0 0;
+    line-height: 1.3;
+    font-weight: 600;
+}
+
+.wotd-definition-short {
+    font-size: 4.8vw;
+}
+
+.wotd-definition-full {
+    font-size: 3.6vw;
+}
+
+.wotd-example {
+    margin: 2vh 0 0 0;
+    font-size: 3.2vw;
+    line-height: 1.3;
+    font-style: italic;
+    opacity: 0.85;
+}
+
+.wotd-footer {
+    text-align: right;
+    font-size: 2.4vw;
+    opacity: 0.6;
+}
